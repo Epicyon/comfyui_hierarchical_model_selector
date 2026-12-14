@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"python-envs.pythonProjects": [
+			{
+				"path": ".",
+				"envManager": "ms-python.python:venv",
+				"packageManager": "ms-python.python:pip"
+			}
+		],
+		"python.analysis.extraPaths": [
+			"${workspaceFolder}/../../"   // adjust to your ComfyUI root
+		],
+		"python.defaultInterpreterPath": "${workspaceFolder}/../../venv/Scripts/python.exe"   // adjust to your venv path
+	}
+}

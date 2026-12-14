@@ -1,5 +1,7 @@
 import json
 import folder_paths
+import torch
+import comfy.sd
 
 
 class _DynamicInputs(dict):
@@ -91,7 +93,7 @@ class HierarchicalModelSelector:
 
 class UNETLoader:
     @classmethod
-    def INPUT_TYPES(s):
+    def INPUT_TYPES(cls):
         return {"required": { "unet_name": (folder_paths.get_filename_list("diffusion_models"), ),
                               "weight_dtype": (["default", "fp8_e4m3fn", "fp8_e4m3fn_fast", "fp8_e5m2"], {"advanced": True})
                              }}
